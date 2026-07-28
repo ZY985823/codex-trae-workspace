@@ -10,7 +10,8 @@ Codex maintains this file. Keep active work at the top. A task may move to `done
 
 | ID | Status | Owner | Branch | Summary | Dependencies |
 | --- | --- | --- | --- | --- | --- |
-| TASK-001 | blocked | Codex | `docs/task-001-collaboration-bootstrap` | Connect this repository to GitHub and adopt the collaboration files. | GitHub repository URL and access authorization |
+| TASK-001 | done | Codex | `main` | Connect this repository to GitHub and adopt the collaboration files. | none |
+| TASK-002 | ready | TRAE | `chore/task-002-trae-github-onboarding` | Connect TRAE Work to the repository and complete a baseline review. | TRAE GitHub authorization |
 
 ## Task Template
 
@@ -29,8 +30,9 @@ Codex maintains this file. Keep active work at the top. A task may move to `done
   - [ ] Required documentation is updated.
   - [ ] PR receives TRAE review.
 
-## Blockers
+## Current External Action
 
-### TASK-001
+### TASK-002
 
-- Missing external input: the target GitHub repository URL and authorization for Codex to push the initial branch. TRAE can be connected after the repository is available in its Code mode.
+- In TRAE Work, use Code mode, authorize GitHub, then open `ZY985823/codex-trae-workspace` on branch `main`.
+- TRAE should record its baseline review in `reviews/TASK-002-review.md` and open a PR only if it changes repository content.
