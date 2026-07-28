@@ -10,7 +10,7 @@ Codex maintains this file. Keep active work at the top. A task may move to `done
 
 | ID | Status | Owner | Branch | Summary | Dependencies |
 | --- | --- | --- | --- | --- | --- |
-| TASK-001 | ready | unassigned | `docs/task-001-collaboration-bootstrap` | Connect this repository to GitHub and adopt the collaboration files. | Git installed; GitHub repository URL |
+| TASK-001 | blocked | Codex | `docs/task-001-collaboration-bootstrap` | Connect this repository to GitHub and adopt the collaboration files. | GitHub repository URL and access authorization |
 
 ## Task Template
 
@@ -28,3 +28,9 @@ Codex maintains this file. Keep active work at the top. A task may move to `done
   - [ ] Automated tests or an explicit verification command is included.
   - [ ] Required documentation is updated.
   - [ ] PR receives TRAE review.
+
+## Blockers
+
+### TASK-001
+
+- Missing external input: the target GitHub repository URL and authorization for Codex to push the initial branch. TRAE can be connected after the repository is available in its Code mode.
